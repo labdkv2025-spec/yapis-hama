@@ -1,0 +1,479 @@
+<html>
+    <head>
+        <title>YAPIS HAMA</title>
+        <link rel="icon" type="image/png" href="logo_yapis.png"/>
+    </head>
+<style>
+    *, html, body {
+    margin: 0;
+    padding: 0;
+    }
+
+    .navbar {
+        background-color: rgba(255, 255, 255, 0);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: absolute;
+        width: 100%;
+        z-index: 999999999999999;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        position: fixed;
+        transition: all ease-in-out 0.3s;
+    
+    }
+
+    .logo-navbar {
+        align-items: center;
+        display: flex;
+    }
+
+    .logo-navbar>a {
+        text-decoration: none;
+    }
+
+    .logo-navbar>a>img {
+        height: 70px;
+        width: auto;
+        padding: 15;
+    }
+
+    .logo-navbar>a>h1 {
+        font-family: sans-serif;
+        font-size: 2em;
+        color: #ffffff;
+    }
+
+    .button-navbar {
+        display: flex;
+    }
+
+    .button-navbar>ul {
+        display: flex;
+    }
+
+    .button-navbar>ul>li {
+        list-style-type: none;
+        padding: 15;
+    }
+
+    .button-navbar>ul>li>a {
+        text-decoration: none;
+        color: #ffffff;
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: 2em;
+    }
+
+    ul>li>a:hover {
+    color: #007F23;
+    background-color: #6969691e;
+    padding: 5;
+    border-radius: 10px;
+    transition: all .3s ease-in-out;
+}
+
+    .navbar.scrolling-active {
+    background-color: #ffffff;
+    .logo-navbar>a>h1 {
+        color: #007F23;
+    }
+
+    ul>li>a {
+    color: #007F23;
+}
+
+    ul>li>a:hover {
+    color: #ffffff;
+    background-color: #007F23;
+}
+
+}
+
+
+    .isi-home {
+        overflow-x: hidden;
+    }
+
+    .isi-home>img {
+        height: 100vh;
+        width: auto;
+        position: relative;
+
+    }
+
+    .isi-home>h1 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: 5em;
+        color: #ffff;
+    }
+
+
+
+      .wrapper-jurusan {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 80px 0;
+        background-color: #f5f5f5;
+      }
+
+      .flip-card {
+        background-color: transparent;
+        width: 250px;
+        height: 300px;
+        perspective: 1000px; /* untuk efek 3D */
+      }
+
+      .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+      }
+
+      .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-card-front, .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        border-radius: 20px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .flip-card-front {
+        background-color: white;
+      }
+
+      .flip-card-front img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 15px;
+      }
+
+      .flip-card-front h1 {
+        color: #008000;
+        font-family: sans-serif;
+        font-size: 1.5em;
+      }
+
+      .flip-card-back {
+        background-color: #008000;
+        color: white;
+        transform: rotateY(180deg);
+        font-family: sans-serif;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      .flip-card-back p {
+        font-size: 1em;
+      }
+
+      .welcome {
+        color: #007F23;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-left: 7%;
+        padding-right: 7%;
+        padding-top: 3%;
+    }
+
+    .wrapper>img {
+        max-width: 270px;
+        float: left;
+        margin-right: 15px;
+        padding-bottom: 7px;
+    }
+
+    .nama-kepsek {
+        color: #007F23;
+        font-size: 48px;
+        font-weight: bold;
+    }
+
+    .jabatan-kepsek {
+        color: #007F23;
+        font-size: 24px;
+        font-family: 'Times New Roman', Times, serif;
+        font-style: italic;
+        padding-bottom: 5px;
+    }
+
+    .isi-sambutan {
+        color:#007F23;
+        font-size: 16px;
+    }
+
+    .isi-sambutan2 {
+        color: #007F23;
+        font-size: 16px;
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .about {
+        padding-top: 3%;
+        padding-bottom: 3%;
+        padding-left: 7%;
+        padding-right: 7%;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .shape-teks {
+        align-items: center;
+        display: flex;
+    }
+
+    .circle {
+        background: #FFE600;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+    }
+
+
+    .about>div>p {
+        color: #007F23;
+        padding-left: 5px;
+        font-size: 48px;
+    }
+
+    .about>p {
+        color: #000000;
+        font-size: 16px;
+    }
+
+    #footer {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.footer {
+    background-color: #007F23;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+
+.footer>h1 {
+    font-family: sans-serif;
+    color: #ffffff;
+}
+
+.icon-teks {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    padding-top: 5px;
+    width: auto;
+    height: 20px;
+}
+
+.icon-teks>p {
+    color: white;
+    padding-left: 8px;
+}
+
+.icon-teks>a {
+    color: white;
+    padding-left: 8px;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        height: 9%;
+        border-radius: 0px;
+    }
+
+    .wrapper-welcome {
+        padding-top: 1%;
+        display: flex;
+        flex-direction: column;
+        float: none;
+    }
+    .wrapper-welcome>img {
+        margin-right: none;
+        padding-left: 21%;
+        padding-right: 21%;
+        max-width: none;
+        width: 58%;
+        padding-bottom: 2%;
+        margin-right: -15px;
+    }
+}
+
+</style>
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+
+        <div class="logo-navbar">
+            <a href="#"><img src="logo_yapis.png" alt=""></a>
+            <a href="#"><h1>YAPIS HAMA</h1></a>
+        </div>
+
+        <div class="button-navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+    </div>
+    <!-- navbar end -->
+
+    <!-- isi -->
+     <div class="isi-home">
+        <img src="background.jpg" alt="">
+        <h1>WELCOME TO NERAKA</h1>
+     </div>
+    <!-- isi 2 -->
+     <div class="wrapper-jurusan">
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="tjkt.png" alt="TJKT">
+            <h1>TJKT</h1>
+          </div>
+          <div class="flip-card-back">
+            <p>TJKT (Teknik Jaringan Komputer dan Telekomunikasi) mempelajari jaringan komputer, server, dan teknologi informasi.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="dkv.png" alt="DKV">
+            <h1>DKV</h1>
+          </div>
+          <div class="flip-card-back">
+            <p>DKV (Desain Komunikasi Visual) mempelajari desain grafis, fotografi, videografi, dan komunikasi visual.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="mplb.png" alt="MPLB">
+            <h1>MPLB</h1>
+          </div>
+          <div class="flip-card-back">
+            <p>MPLB (Manajemen Perkantoran dan Layanan Bisnis) fokus pada manajemen, administrasi, dan pelayanan bisnis.</p>
+          </div>
+        </div>
+      </div>
+     </div>
+     <!-- isi 3 -->
+        <div class="welcome">
+             <div class="wrapper-welcome">
+            <img src="" alt="">
+            <div class="text-box">
+                <p class="nama-kepsek">Sahaka Rumagia</p>
+                <p class="jabatan-kepsek">Kepala Sekolah SMK YAPIS</p>
+                <Dalam class="isi-sambutan"><br>Kepada para siswa, orang tua, guru, dan pengunjung yang
+                    terhormat,<br><br>
+                    Saya dengan senang hati
+                    menyambut Anda semua ke website kami. Di sini, Yayasan Pendidikan Islam Timika berkomitmen untuk
+                    menyediakan informasi yang relevan, bermanfaat, dan terkini mengenai segala hal yang berkaitan
+                    dengan kehidupan di sekolah kami. <br> Situs web Yayasan Pendidikan Islam Timika merupakan
+                    gerbang
+                    virtual yang membawa Anda ke dunia pendidikan yang dinamis dan inspiratif. Mulai dari jadwal
+                    kegiatan hingga berita terbaru, dari informasi akademik hingga prestasi siswa, kami berupaya
+                    memberikan gambaran komprehensif tentang kehidupan di sekolah kami. <br><br> Situs web Yayasan
+                    Pendidikan Islam Timika merupakan gerbang virtual yang membawa Anda ke
+                    dalam dunia pendidikan yang dinamis, inspiratif, dan sarat akan nilai-nilai Islami. Melalui platform
+                    ini, kami
+                    menyajikan informasi lengkap dan terpercaya seputar aktivitas sekolah, mulai dari jadwal kegiatan,
+                    agenda
+                    akademik, dan program keagamaan, hingga berita terbaru, pengumuman penting, serta informasi
+                    pendaftaran siswa
+                    baru. Situs ini juga menjadi etalase digital bagi berbagai prestasi siswa, karya kreatif, dan
+                    inovasi pendidikan
+                    yang berkembang di bawah naungan Yayasan Pendidikan Islam Timika. Dengan komitmen untuk terus
+                    menghadirkan
+                    konten yang relevan dan edukatif, kami berharap situs ini dapat menjadi jembatan komunikasi yang
+                    efektif antara
+                    sekolah, siswa, orang tua, serta masyarakat luas, sekaligus mencerminkan semangat kami dalam
+                    membangun generasi
+                    unggul, beriman, dan siap menghadapi tantangan zaman.
+                    </p>
+            </div>
+        </div>
+    </div>
+        <!-- isi 4 -->
+    <div class="about">
+        <div class="shape-teks">
+            <div class="circle"></div>
+            <p>About Us</p>
+        </div>
+        <p>SMK YAPIS Mimika adalah sekolah menengah kejuruan berbasis Islam yang berlokasi di Kabupaten Mimika, Papua
+            Tengah. Sekolah ini mengintegrasikan pendidikan kejuruan dengan pembentukan karakter Islami, guna mencetak
+            lulusan yang berkompeten, berakhlak mulia, dan siap menghadapi tantangan zaman. Dengan jurusan-jurusan yang
+            relevan dengan dunia kerja dan dukungan lingkungan belajar yang religius dan disiplin, SMK YAPIS Mimika
+            membekali siswa agar siap kerja, siap kuliah, dan siap bersaing di era digital serta revolusi industri 4.0.
+        </p>
+    </div>
+
+        <!-- footer -->
+            <div class="footer">
+            <h1>SMKS TIK YAPIS MIMIKA</h1>
+            <div class="icon-teks">
+                <img src="locationicon.png" class="icon" />
+                <p>Jl. Megantara, Kwamki, Kec. Mimika Baru, Kabupaten Mimika, Papua Tengah</p>
+            </div>
+            <div class="icon-teks">
+                <img src="telephoneicon.png" class="icon">
+                <p>+62 812 1595 2279</p>
+            </div>
+            <div class="icon-teks">
+                <img src="mailicon.png" class="icon">
+                <p>yapis_smk@yahoo.co.id</p>
+            </div>
+            <div class="icon-teks">
+                <img src="instagramicon.png" class="icon">
+                <a href="https://www.instagram.com/smkpkyapistmk/" target="_blank">@smkpkyapistmk</a>
+            </div>
+        </div>
+        <!-- footer emd -->
+</body>
+    <script>
+        const navBar = document.querySelector(".navbar");
+
+    window.addEventListener ("scroll", () => {
+        const windowPosition = window.scrollY > 0;
+        navBar.classList.toggle ("scrolling-active",windowPosition);
+    });
+    </script>
+</html>
